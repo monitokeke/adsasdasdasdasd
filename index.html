@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Kristell, con todo mi amor</title>
+<meta name="theme-color" content="#170f2b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Para Kristell, con todo mi amor">
+<meta property="og:description" content="Una página hecha con mucho amor.">
+<meta name="description" content="Una página para decirte cuánto te amo, Kristell.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💗</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300;1,9..144,600&family=Nunito:wght@400;600&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --noche:#170f2b;
+  --noche-2:#241745;
+  --rosa:#ff7a9c;
+  --lila:#c9b6ff;
+  --marfil:#fff3ee;
+  --tenue:#b9aed6;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Nunito',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{
+  background:radial-gradient(1200px 700px at 50% -10%,var(--noche-2),var(--noche) 70%) fixed;
+  color:var(--marfil);font-family:var(--sans);font-size:1.1rem;line-height:1.7;
+  overflow-x:hidden;
+}
+#estrellas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main{position:relative;z-index:1}
+section{max-width:760px;margin:0 auto;padding:6rem 1.5rem}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lila);outline-offset:4px}
+
+/* Portada */
+.portada{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem 1.5rem}
+.portada p.pre{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.2rem,3vw,1.6rem);color:var(--lila)}
+.portada h1{
+  font-family:var(--serif);font-weight:600;font-style:italic;
+  font-size:clamp(4rem,19vw,11rem);line-height:.95;letter-spacing:-.03em;
+  background:linear-gradient(100deg,var(--marfil) 20%,var(--rosa) 85%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  padding:.1em .15em;
+}
+.corazon{width:clamp(56px,10vw,84px);margin-top:1.5rem;animation:latido 1.2s ease-in-out infinite;filter:drop-shadow(0 0 22px rgba(255,122,156,.7))}
+@keyframes latido{0%,100%{transform:scale(1)}15%{transform:scale(1.16)}30%{transform:scale(1)}45%{transform:scale(1.1)}}
+.portada .bajar{margin-top:3rem;color:var(--tenue);text-decoration:none;font-size:1rem}
+.portada .bajar:hover{color:var(--marfil)}
+
+h2{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(1.9rem,5vw,2.8rem);line-height:1.2;margin-bottom:1.5rem}
+
+/* Medidor */
+.medidor{background:rgba(255,255,255,.05);border:1px solid rgba(201,182,255,.25);border-radius:28px;padding:2rem;text-align:center}
+.barra{height:22px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:1.5rem 0 1rem}
+.barra div{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--lila),var(--rosa));transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.nivel{font-family:var(--serif);font-size:clamp(2.4rem,9vw,4rem);color:var(--rosa);font-weight:600;line-height:1}
+.frase{min-height:3.4em;color:var(--tenue);margin-top:.8rem}
+button.btn{
+  margin-top:1rem;background:var(--rosa);color:var(--noche);border:0;border-radius:99px;
+  font:600 1.05rem var(--sans);padding:.9rem 2rem;cursor:pointer;transition:transform .15s,box-shadow .15
